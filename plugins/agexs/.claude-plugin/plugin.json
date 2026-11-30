@@ -1,0 +1,25 @@
+{
+  "name": "agexs",
+  "version": "0.2.0",
+  "description": "agexs for Claude Code: team memory (agexs brain), one login",
+  "author": {
+    "name": "Srino Systems eU",
+    "email": "info@srino.net"
+  },
+  "userConfig": {
+    "server": {
+      "type": "string",
+      "title": "brain server URL",
+      "description": "Your agexs brain server (no trailing slash); keep the default for the hosted one",
+      "default": "https://brain.agexs.dev",
+      "required": false
+    },
+    "mem": {
+      "type": "boolean",
+      "title": "agexs brain hooks",
+      "description": "Memory pushes, team rules and lessons (off: agexs install claude --no-brain does the same)",
+      "default": true,
+      "required": false
+    }
+  }
+}
