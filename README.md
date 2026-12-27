@@ -9,11 +9,10 @@ This repository is the Claude Code plugin marketplace of [axs](https://axs.sh). 
   ([Connect your agents](https://axs.sh/docs/getting-started/agents)).
 - `brain@agexs`: agexs brain only, without the agexs CLI.
 
-(`axs@axs`, `brain@axs` and `mem@axs` are the old names in the old marketplace `axs-sh/claude`; `agexs install claude` moves them.)
 
 ## Install
 
-With the axs CLI ([install it](https://axs.sh/docs/getting-started)):
+With the agexs CLI ([install it](https://axs.sh/docs/getting-started)):
 
 ```
 agexs login
